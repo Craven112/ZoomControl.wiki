@@ -55,19 +55,20 @@ The HC-05 has 6 pins, of which 4 will be used. Note the voltage divider on the R
 * VCC = To VCC (5V)
 * EN = Not connected
 
-Note: Some pins might be labeled differently on your model
+**Note: Some pins might be labeled differently on your model**
 
 ## Control
-**Note: Expression pedal function is currently not fully working!**
+**Note: Expression pedal function is currently not fully working!**  
 The footcontroller can simulate both a footswitch and an expression pedal through a single stereo cable. 
 * Sleeve = Not connected (ground is already supplied through the USB cable)
 * Ring = Pin 9
 * Tip = Pin 8
 
-How it works:
+How it works:  
 Under normal operation:
 * Tip = High
 * Ring = Variable voltage (expression pedal function)
+
 To go into the tuner:
 * Tip = Low
 * Ring = Low
