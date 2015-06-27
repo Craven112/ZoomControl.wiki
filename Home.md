@@ -68,6 +68,9 @@ Optional:
 * 6.3mm Stereo Jack
 * Enclosure
 
+# Disclaimer
+**I cannot be held responsible for any damages. This includes electrocution, lost fingers, lost gigs due to malfunction, etc. Everything is still in beta, so expect bugs and other problems. Use at your own risk!**
+
 # Setting it all up
 1. Upload the Arduino code
 2. Set the HC-05 baud rate to 115200 ([guide](http://www.instructables.com/id/AT-command-mode-of-HC-05-Bluetooth-module/?ALLSTEPS))
