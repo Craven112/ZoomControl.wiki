@@ -1,6 +1,43 @@
 Welcome to the ZoomControl wiki!
 This wiki will include all you need to know to make your own Zoom controller.
 
+# Introduction
+At the center of it all is an Arduino with a USB host shield. The Zoom is connected to the USB host shield, and is sent program changes (A0-J9). Using a HC-05 bluetooth module the Arduino communicates with my Android tablet.  
+  
+The main screen of the app shows a list of songs, for ever song three patches can be saved (patch A, B and C), allowing quick switching of patches within songs. By pressing the name of a song you select it, the Zoom will go to patch A of the selected song. You can change between patch A, B and C with the buttons in the app, or with the (optional) footswitches.
+  
+Overview of the main screen of the app:  
+Top middle: Song number and name of current song  
+Top right: buttons to switch between patch A, B and C. In the picture patch B is selected, as indicated by the red lettering.  
+Left: list of songs, you can scroll down.  
+  
+To the right of the list: textbox that can be filled with any text you like, lyrics, chords, whatever. The shown text changes with the songs.  
+Bottom left: Up/down buttons, moves the selected song up or down.  
+Bottom middle: volume slider (not functioning atm).  
+Lower right: Tuner button, goes to tuner. Settings button, goes to settings menu (currently only setting is to clear all data). Edit song button, goes to the song edit menu (see pic).  
+  
+I made a pedalboard with 6 footswitches, from left to right: patchA, patchB, patchC, prev song, next song, and tuner. You don’t need the pedal board, since the Zoom can be fully controlled with the Android device, but for changing patches in the middle of the song it is much more convenient to use footswitches.  
+  
+**Features:**
+* up to 100 songs, with 3 patches and a text box each
+* songs order can be changed
+* move/copy/insert functions
+* area for notes/chords/lyrics
+* clear all (deletes all song settings)
+* Zoom is powered through USB
+* 1 footswitch for each patch (A,B and C) with indicator led
+* prev/next song switches
+* tuner switch with indicator light
+* power/BT connection indicator light (red = no connection, green = connection)
+* power in & out (5v out for charging the Android device)
+* control out (goes into the control in on the Zoom, allows tuner mode and in the future volume control)
+  
+Work in progress/future features:  
+* volume control using on-screen slider. Can also be used for other things, it's basically a simulated expression pedal (will need to use a DAC, since PWM isn’t read correctly by the Zoom)
+* backup/import set
+
+There are still some bugs that I need to work out, and some features to add, but I do believe I’ve made a quite powerful addition to my Zoom B3. Let me know what you think. And if you have questions or suggestions for features, please let me know.  
+
 # Requirements
 Minimum requirements:
 * Zoom B3/G3
