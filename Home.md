@@ -62,13 +62,13 @@ There are still some bugs that I need to work out, and some features to add, but
 You can get away with only using the Android app, without any footswitches. But I don't recommend it. You could also choose to use less switches, for instance only 2 patch switches, or you could leave the prev/next song switches out. It's all up to you.  
 If you don't need the tuner and expression simulation option, you can leave out the tuner switch and the stereo jack. If you only want the tuner, not the expression simulation you can use a mono jack instead of stereo.  
   
-Minimum requirements:
+**Minimum requirements**
 * Zoom B3/G3
 * Arduino Uno
 * Arduino USB Host Shield
 * HC-05 Bluetooth Module
 
-Optional:
+**Optional**
 * Momentary footswitches (6x)
 * LEDs (4x mono color, 1x duo color)
 * 6.3mm Stereo Jack
