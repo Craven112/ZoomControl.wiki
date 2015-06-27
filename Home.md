@@ -12,10 +12,11 @@ In the future I will write a 'lite' version of the code, that does not need an A
 Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview.  
   
 At the center of it all is an Arduino with a USB host shield. The Zoom is connected to the USB host shield, and is sent program changes (A0-J9). Using a HC-05 bluetooth module the Arduino communicates with my Android tablet.  
-  
+ 
+![](http://img.photobucket.com/albums/v329/craven112/20150626_021836.jpg)
+   
 The main screen of the app shows a list of songs, for ever song three patches can be saved (patch A, B and C), allowing quick switching of patches within songs. By pressing the name of a song you select it, the Zoom will go to patch A of the selected song. You can change between patch A, B and C with the buttons in the app, or with the (optional) footswitches.
   
-![](http://img.photobucket.com/albums/v329/craven112/20150626_021836.jpg)
 Overview of the main screen of the app:  
 Top middle: Song number and name of current song  
 Top right: buttons to switch between patch A, B and C. In the picture patch B is selected, as indicated by the red lettering.  
@@ -25,6 +26,8 @@ To the right of the list: textbox that can be filled with any text you like, lyr
 Bottom left: Up/down buttons, moves the selected song up or down.  
 Bottom middle: volume slider (not functioning atm).  
 Lower right: Tuner button, goes to tuner. Settings button, goes to settings menu (currently only setting is to clear all data). Edit song button, goes to the song edit menu (see pic).  
+  
+![Main screen](http://img.photobucket.com/albums/v329/craven112/20150626_022018.jpg)
   
 I made a pedalboard with 6 footswitches, from left to right: patchA, patchB, patchC, prev song, next song, and tuner. You don’t need the pedal board, since the Zoom can be fully controlled with the Android device, but for changing patches in the middle of the song it is much more convenient to use footswitches.  
   
