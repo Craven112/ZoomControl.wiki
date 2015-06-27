@@ -59,6 +59,9 @@ There are still some bugs that I need to work out, and some features to add, but
 **I cannot be held responsible for any damages. This includes electrocution, lost fingers, lost gigs due to malfunction, etc. Everything is still in beta, so expect bugs and other problems. Use at your own risk!**
 
 # Requirements
+You can get away with only using the Android app, without any footswitches. But I don't recommend it. You could also choose to use less switches, for instance only 2 patch switches, or you could leave the prev/next song switches out. It's all up to you.  
+If you don't need the tuner and expression simulation option, you can leave out the tuner switch and the stereo jack. If you only want the tuner, not the expression simulation you can use a mono jack instead of stereo.  
+  
 Minimum requirements:
 * Zoom B3/G3
 * Arduino Uno
