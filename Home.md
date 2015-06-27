@@ -134,3 +134,9 @@ Under normal operation (use as expression pedal):
 To go into the tuner:
 * Tip = Low
 * Ring = Low
+
+## Using the Android app
+**Note: The app was made for a Samsung Galaxy Tab 2 10.1", it might not display properly on your device.**
+**Note: Starting up the app for the first time might take some time, please be patient.**
+
+This section will be added later
