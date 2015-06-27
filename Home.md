@@ -3,8 +3,8 @@ This wiki will include all you need to know to make your own Zoom controller.
 
 # Requirements
 Minimum requirements:
--Zoom B3/G3
--Arduino Uno
+*-Zoom B3/G3
+*-Arduino Uno
 -Arduino USB Host Shield
 -HC-05 Bluetooth Module
 
