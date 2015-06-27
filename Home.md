@@ -24,7 +24,7 @@ Optional:
 
 # Arduino connections
 Here's a schematic of the whole footcontroller:
-
+![](http://img.photobucket.com/albums/v329/craven112/ZoomControl.jpg)
 
 
 ## Footswitches
