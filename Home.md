@@ -80,14 +80,15 @@ If you don't need the tuner and expression simulation option, you can leave out 
 # Setting it all up
 1. Download the Arduino code and Android app [here](https://github.com/Craven112/ZoomControl/archive/master.zip).
 2. Upload the Arduino code to the Arduino ([guide](https://www.arduino.cc/en/Main/Howto))
-3. Set the HC-05 baud rate to 115200 ([guide](http://www.instructables.com/id/AT-command-mode-of-HC-05-Bluetooth-module/?ALLSTEPS))
+3. Set the HC-05 baud rate to 115200 ([guide](http://www.instructables.com/id/AT-command-mode-of-HC-05-Bluetooth-module/?ALLSTEPS)) You can also change the name and password if you like.
 4. Connect everything to the Arduino
-5. Install the Android app & run it
-6. Connect the Zoom to the USB host shield
-7. Done!
+5. Pair the HC-05 to your Android device (default password is probably 0000)
+6. Install the Android app & run it
+7. Connect the Zoom to the USB host shield
+8. Done!
 
 # Arduino connections
-Here's a schematic of the whole footcontroller:
+Here's a schematic of the footcontroller:
 ![](http://img.photobucket.com/albums/v329/craven112/ZoomControl.jpg)
 
 
