@@ -67,12 +67,14 @@ If you don't need the tuner and expression simulation option, you can leave out 
 * Arduino Uno
 * Arduino USB Host Shield
 * HC-05 Bluetooth Module
+* Resistors: 1x10k, 1x22k
 
 **Optional**
 * Momentary footswitches (6x)
 * LEDs (4x mono color, 1x duo color)
 * 6.3mm Stereo Jack
 * Enclosure
+* Resistors: 1x220 ohm for every LED, 10k for every switch
 
 
 # Setting it all up
@@ -90,7 +92,7 @@ Here's a schematic of the whole footcontroller:
 
 
 ## Footswitches
-Each footswitch is connected to vcc at one pole, and to ground through a 10k resistor and to the arduino at the other pole, just like at the [blink tutorial](https://www.arduino.cc/en/Tutorial/Button). They are connected to the following Arduino (analog) pins:
+Each footswitch is connected to vcc at one leg, and to ground through a 10k resistor and to the arduino at the other leg, just like at the [blink tutorial](https://www.arduino.cc/en/Tutorial/Button). They are connected to the following Arduino (analog) pins:
 * PatchA = A0
 * PatchB = A1
 * PatchC = A2
@@ -99,7 +101,7 @@ Each footswitch is connected to vcc at one pole, and to ground through a 10k res
 * Tuner/Mute = A5
 
 ## LEDs
-The leds are connected to a pin and ground, with a 220 ohm resistor in series. The duo led has a single cathode (-) leg, so the resistors are placed at the anode (+) side. The duo led is the power/BT on indicator
+The leds are connected to an Arduino pin and ground, with a 220 ohm resistor in series. The duo led has a single cathode (-) leg, so the resistors are placed at the anode (+) side. The duo led is the power/BT on indicator
 They are connected to the following arduino pins:
 * LED A = 2
 * LED B = 3
