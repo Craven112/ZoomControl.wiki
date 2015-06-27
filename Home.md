@@ -55,6 +55,9 @@ I made a pedalboard with 6 footswitches, from left to right: patchA, patchB, pat
 
 There are still some bugs that I need to work out, and some features to add, but I do believe I’ve made a quite powerful addition to my Zoom B3. Let me know what you think. And if you have questions or suggestions for features, please let me know.  
 
+# Disclaimer
+**I cannot be held responsible for any damages. This includes electrocution, lost fingers, lost gigs due to malfunction, etc. Everything is still in beta, so expect bugs and other problems. Use at your own risk!**
+
 # Requirements
 Minimum requirements:
 * Zoom B3/G3
@@ -68,8 +71,6 @@ Optional:
 * 6.3mm Stereo Jack
 * Enclosure
 
-# Disclaimer
-**I cannot be held responsible for any damages. This includes electrocution, lost fingers, lost gigs due to malfunction, etc. Everything is still in beta, so expect bugs and other problems. Use at your own risk!**
 
 # Setting it all up
 1. Upload the Arduino code
