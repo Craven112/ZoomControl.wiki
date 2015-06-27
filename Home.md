@@ -26,8 +26,12 @@ To the right of the list: textbox that can be filled with any text you like, lyr
 Bottom left: Up/down buttons, moves the selected song up or down.  
 Bottom middle: volume slider (not functioning atm).  
 Lower right: Tuner button, goes to tuner. Settings button, goes to settings menu (currently only setting is to clear all data). Edit song button, goes to the song edit menu (see pic).  
-  
+ 
+**The main screen** 
 ![Main screen](http://img.photobucket.com/albums/v329/craven112/20150626_022018.jpg)
+  
+**The edit song screen**  
+![](http://img.photobucket.com/albums/v329/craven112/20150626_022029.jpg)
   
 I made a pedalboard with 6 footswitches, from left to right: patchA, patchB, patchC, prev song, next song, and tuner. You don’t need the pedal board, since the Zoom can be fully controlled with the Android device, but for changing patches in the middle of the song it is much more convenient to use footswitches.  
   
