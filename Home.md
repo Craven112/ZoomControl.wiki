@@ -65,9 +65,9 @@ The footcontroller can simulate both a footswitch and an expression pedal throug
 * Tip = Pin 8
 
 How it works:  
-Under normal operation:
+Under normal operation (use as expression pedal):
 * Tip = High
-* Ring = Variable voltage (expression pedal function)
+* Ring = Variable voltage
 
 To go into the tuner:
 * Tip = Low
