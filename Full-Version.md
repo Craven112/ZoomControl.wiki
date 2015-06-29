@@ -1,5 +1,7 @@
 This is for the full version. For the standalone version go [here](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version).
-***  
+
+***
+
 # Contents
 [Overview](https://github.com/Craven112/ZoomControl/wiki/Full-Version#overview)  
 [Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Full-Version#disclaimer)  
@@ -8,8 +10,10 @@ This is for the full version. For the standalone version go [here](https://githu
 [Arduino connections](https://github.com/Craven112/ZoomControl/wiki/Full-Version#arduino-connections)  
 [Standalone mode](https://github.com/Craven112/ZoomControl/wiki/Full-Version#standalone-mode)  
 [Failsafe](https://github.com/Craven112/ZoomControl/wiki/Full-Version#failsafe)  
-[Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app)  
+[Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app) 
+ 
 ***  
+
 # Overview
 Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview.  
   
@@ -58,10 +62,14 @@ I made a pedalboard with 6 footswitches, from left to right: patchA, patchB, pat
 * backup/import set
 
 There are still some bugs that I need to work out, and some features to add, but I do believe I’ve made a quite powerful addition to my Zoom B3. Let me know what you think. And if you have questions or suggestions for features, please let me know.  
+
 ***
+
 # Disclaimer
 **I cannot be held responsible for any damages. This includes electrocution, lost fingers, lost gigs due to malfunction, etc. Everything is still in beta, so expect bugs and other problems. Use at your own risk!**
+
 ***
+
 # Requirements
 You can get away with only using the Android app, without any footswitches. But I don't recommend it. You could also choose to use less switches, for instance only 2 patch switches, or you could leave the prev/next song switches out. It's all up to you.  
 If you don't need the tuner and expression simulation option, you can leave out the tuner switch and the stereo jack. If you only want the tuner, not the expression simulation you can use a mono jack instead of stereo.  
@@ -79,7 +87,9 @@ If you don't need the tuner and expression simulation option, you can leave out 
 * 6.3mm Stereo Jack
 * Enclosure
 * Resistors: 1x220 ohm for every LED, 10k for every switch
+
 ***
+
 # Setting it all up
 1. Download the Arduino code and Android app [here](https://github.com/Craven112/ZoomControl/archive/master.zip).
 2. Upload the Arduino code to the Arduino ([guide](https://www.arduino.cc/en/Main/Howto))
@@ -89,7 +99,9 @@ If you don't need the tuner and expression simulation option, you can leave out 
 6. Install the Android app & run it
 7. Connect the Zoom to the USB host shield
 8. Done!  
+
 ***
+
 # Arduino connections
 Here's a schematic of the footcontroller:
 ![](http://img.photobucket.com/albums/v329/craven112/ZoomControl.jpg)
@@ -139,7 +151,9 @@ Under normal operation (use as expression pedal):
 To go into the tuner:
 * Tip = Low
 * Ring = Low  
+
 ***
+
 # Standalone mode
 The full version has the option to use it as a standalone controller. To go into standalone mode you must power the controller down, and while holding the tuner button, power it back up. Keep holding the tuner button until the power led turns orange. Functions:
 * PatchA button: Previous patch
@@ -148,10 +162,14 @@ The full version has the option to use it as a standalone controller. To go into
 * PrevSong button: Next Bank
 * NextSong button: Not in use
 * Tuner button: Tuner/mute  
+
 ***
+
 # Failsafe
 In case the bluetooth connection is lost, the controller has a failsafe function. The power led will turn red to indicate that the bluetooth connection is lost. The three patches will stay just like they were before the connection was lost. If either the previous or next song button is pressed the failsafe is activated. It will load three chosen patches into patch A, B and C. It is advised to use the three most important patches for this, the ones that are most essential to you. The failsafe patches can be set up in the Arduino code, under 'failsafeA', 'failsafeB', and 'failsafeC'. The default settings are patches A0, A1 and A2 respectively.  
+
 ***
+
 # Android app
 **Note: The app was made for a Samsung Galaxy Tab 2 10.1", it might not display properly on your device.**  
   
