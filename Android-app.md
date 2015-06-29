@@ -5,12 +5,25 @@
 
 ***
 
+# Contents
+[Overview](https://github.com/Craven112/ZoomControl/wiki/Android-app#overview)  
+[Start screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#start-screen)  
+[Main screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#main-screen)  
+[Edit song screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#edit-song-screen)  
+[Settings screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#settigs-screen)  
+
+***
+
 # Overview
 The Android app can be used to control the full version of the controller. The idea is that you make a list of songs. You can assign 3 different patches (patch A, B and C) to each song.
+
+***
 
 # Start screen
 ![](http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-29-23-48-04.png)
 When you start the app you'll see the start screen with 3 buttons. Make sure bluetooth is on, and you've paired your Android device with the HC-05. You can then press the 'Connect to Bluetooth' button. You have to select the HC-05 from the list, and the text below the connect and disconnect buttons should change from orange to green. You can then press the 'next' button to go to the main screen.
+
+***
 
 # Main screen
 ![](http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-29-23-59-42_1.png)
@@ -30,6 +43,8 @@ At the bottom center there is a slider. This is to set the volume of the current
 **This is currently not working!**
 
 Pressing the patch switches on the footcontroller changes the color of the buttons at the top right, indicating which patch is selected. When you press the tuner foorswitch the 'tuner' button will also turn red. Pressing the previous and next footswitches will select the next or previous song in the list. The patches and text follow.
+
+***
 
 # Edit song screen
 ![](http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-30-00-12-18.png)
@@ -51,6 +66,8 @@ Insert: This moves the selected song to the selected position.
 Swap: This swaps the currently selected song and the song selected in the second box with each other.  
 Copy: This copies the selected song to the selected position (this replaces the old song at that position).  
 Delete: This deletes the song at the selected position. The currently selected song is default.  
+
+***
 
 # Settings screen
 The settings screen currently only has the option to clear all data. This will delete all song names and any text you've saved, and it will set all patches to A0.
