@@ -154,6 +154,7 @@ To go into the tuner:
 ***
 
 # Standalone mode
+[This](http://youtu.be/Rjt3g90Kfm8) video demonstrates the standalone mode.  
 The full version has the option to use it as a standalone controller. To go into standalone mode you must power the controller down, and while holding the tuner button, power it back up. Keep holding the tuner button until the power led turns orange. Functions:
 * PatchA button: Previous patch
 * PatchB button: Next patch
@@ -165,6 +166,7 @@ The full version has the option to use it as a standalone controller. To go into
 ***
 
 # Failsafe
+[This](http://youtu.be/LWHE9HtwXv4) video demonstrates the failsafe function.  
 In case the bluetooth connection is lost, the controller has a failsafe function. The power led will turn red to indicate that the bluetooth connection is lost. The three patches will stay just like they were before the connection was lost. If either the previous or next song button is pressed the failsafe is activated. It will load three chosen patches into patch A, B and C. It is advised to use the three most important patches for this, the ones that are most essential to you. The failsafe patches can be set up in the Arduino code, under 'failsafeA', 'failsafeB', and 'failsafeC'. The default settings are patches A0, A1 and A2 respectively.  
 
 ***
