@@ -1,14 +1,14 @@
 This is for the full version. For the standalone version go [here](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version).
 
 # Contents
-[Overview](https://github.com/Craven112/ZoomControl/wiki/Full-Version#overview)
-[Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Full-Version#disclaimer)
-[Requirements](https://github.com/Craven112/ZoomControl/wiki/Full-Version#requirements)
-[Setting it all up](https://github.com/Craven112/ZoomControl/wiki/Full-Version#setting-it-all-up)
-[Arduino connections](https://github.com/Craven112/ZoomControl/wiki/Full-Version#arduino-connections)
-[Standalone mode](https://github.com/Craven112/ZoomControl/wiki/Full-Version#standalone-mode)
-[Failsafe](https://github.com/Craven112/ZoomControl/wiki/Full-Version#failsafe)
-[Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app)
+[Overview](https://github.com/Craven112/ZoomControl/wiki/Full-Version#overview)  
+[Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Full-Version#disclaimer)  
+[Requirements](https://github.com/Craven112/ZoomControl/wiki/Full-Version#requirements)  
+[Setting it all up](https://github.com/Craven112/ZoomControl/wiki/Full-Version#setting-it-all-up)  
+[Arduino connections](https://github.com/Craven112/ZoomControl/wiki/Full-Version#arduino-connections)  
+[Standalone mode](https://github.com/Craven112/ZoomControl/wiki/Full-Version#standalone-mode)  
+[Failsafe](https://github.com/Craven112/ZoomControl/wiki/Full-Version#failsafe)  
+[Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app)  
 
 # Overview
 Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview.  
@@ -96,7 +96,7 @@ Here's a schematic of the footcontroller:
 ![](http://img.photobucket.com/albums/v329/craven112/ZoomControl.jpg)
 
 
-## Footswitches
+### Footswitches
 Each footswitch is connected to vcc at one leg, and to ground through a 10k resistor and to the arduino at the other leg, just like at the [blink tutorial](https://www.arduino.cc/en/Tutorial/Button). They are connected to the following Arduino (analog) pins:
 * PatchA = A0
 * PatchB = A1
@@ -105,7 +105,7 @@ Each footswitch is connected to vcc at one leg, and to ground through a 10k resi
 * Next song = A4
 * Tuner/Mute = A5
 
-## LEDs
+### LEDs
 The leds are connected to an Arduino pin and ground, with a 220 ohm resistor in series. The duo led has a single cathode (-) leg, so the resistors are placed at the anode (+) side. The duo led is the power/BT on indicator
 They are connected to the following arduino pins:
 * LED A = 2
@@ -115,7 +115,7 @@ They are connected to the following arduino pins:
 * LED Power Green = 6
 * LED Tuner = 7
 
-## HC-05
+### HC-05
 The HC-05 has 6 pins, of which 4 will be used. Note the voltage divider on the RX pin, this is necessary to reduce the voltage from 5V to 3.3V. This voltage divider can be made from 2 resistors of which one is around twice as big as the other. I used 22K and 10K. You connect both resistors in series, connect the 10K resistor to the Arduino pin, the 22K resistor to ground, and the HC-05 RX pin in the middle of the two resistors (where they are connected). The HC-05 is connected as follows:
 * State = Not connected
 * RX = To TX (pin 1) on the Arduino, through the voltage divider
@@ -126,7 +126,7 @@ The HC-05 has 6 pins, of which 4 will be used. Note the voltage divider on the R
 
 **Note: Some pins might be labeled differently on your model**
 
-## Control
+### Control
 **Note: Expression pedal function is currently not fully working!**  
 The footcontroller can simulate both a footswitch and an expression pedal through a single stereo cable. 
 * Sleeve = Not connected (ground is already supplied through the USB cable)
