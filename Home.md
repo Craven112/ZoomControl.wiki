@@ -11,4 +11,6 @@ Differences between the two can be found [here](https://github.com/Craven112/Zoo
 
 More info on the Android app can be found [here](https://github.com/Craven112/ZoomControl/wiki/Android-app).
 
+Video demonstrations can be found [here](https://github.com/Craven112/ZoomControl/wiki/Videos).
+
 Contact me: cdeenen@outlook.com
