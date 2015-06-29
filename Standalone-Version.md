@@ -4,7 +4,7 @@ This is for the standalone version. For the full version go [here](https://githu
 
 # Contents
 [Overview](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#overview)  
-[Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#diclaimer)  
+[Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#disclaimer)  
 [Requirements](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#requirements)  
 [Setting it all up](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#setting-it-all-up)  
 [Arduino connections](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#arduino-connections)  
