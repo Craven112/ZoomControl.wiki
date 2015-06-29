@@ -1,0 +1,1 @@
+This is for the standalone version. For the full version go here.
