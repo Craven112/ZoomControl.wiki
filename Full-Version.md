@@ -88,8 +88,8 @@ If you don't need the tuner and expression simulation option, you can leave out 
 5. Pair the HC-05 to your Android device (default password is probably 0000)
 6. Install the Android app & run it
 7. Connect the Zoom to the USB host shield
-8. Done!
-***  
+8. Done!  
+***
 # Arduino connections
 Here's a schematic of the footcontroller:
 ![](http://img.photobucket.com/albums/v329/craven112/ZoomControl.jpg)
@@ -138,7 +138,7 @@ Under normal operation (use as expression pedal):
 
 To go into the tuner:
 * Tip = Low
-* Ring = Low
+* Ring = Low  
 ***
 # Standalone mode
 The full version has the option to use it as a standalone controller. To go into standalone mode you must power the controller down, and while holding the tuner button, power it back up. Keep holding the tuner button until the power led turns orange. Functions:
@@ -147,10 +147,10 @@ The full version has the option to use it as a standalone controller. To go into
 * PatchC button: Previous bank
 * PrevSong button: Next Bank
 * NextSong button: Not in use
-* Tuner button: Tuner/mute
+* Tuner button: Tuner/mute  
 ***
 # Failsafe
-In case the bluetooth connection is lost, the controller has a failsafe function. The power led will turn red to indicate that the bluetooth connection is lost. The three patches will stay just like they were before the connection was lost. If either the previous or next song button is pressed the failsafe is activated. It will load three chosen patches into patch A, B and C. It is advised to use the three most important patches for this, the ones that are most essential to you. The failsafe patches can be set up in the Arduino code, under 'failsafeA', 'failsafeB', and 'failsafeC'. The default settings are patches A0, A1 and A2 respectively.
+In case the bluetooth connection is lost, the controller has a failsafe function. The power led will turn red to indicate that the bluetooth connection is lost. The three patches will stay just like they were before the connection was lost. If either the previous or next song button is pressed the failsafe is activated. It will load three chosen patches into patch A, B and C. It is advised to use the three most important patches for this, the ones that are most essential to you. The failsafe patches can be set up in the Arduino code, under 'failsafeA', 'failsafeB', and 'failsafeC'. The default settings are patches A0, A1 and A2 respectively.  
 ***
 # Android app
 **Note: The app was made for a Samsung Galaxy Tab 2 10.1", it might not display properly on your device.**  
