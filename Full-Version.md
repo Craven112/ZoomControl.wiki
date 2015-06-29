@@ -1,1 +1,1 @@
-This is for the full version. For the standalone version go here.
+This is for the full version. For the standalone version go [here](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version).
