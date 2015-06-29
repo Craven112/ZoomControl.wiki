@@ -10,7 +10,7 @@
 [Start screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#start-screen)  
 [Main screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#main-screen)  
 [Edit song screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#edit-song-screen)  
-[Settings screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#settigs-screen)  
+[Settings screen](https://github.com/Craven112/ZoomControl/wiki/Android-app#settings-screen)  
 
 ***
 
