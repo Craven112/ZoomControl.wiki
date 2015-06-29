@@ -13,6 +13,7 @@ This is for the standalone version. For the full version go [here](https://githu
 
 # Overview
 The standalone version of the controller can be used to navigate through the patches of your Zoom. It has footswitches for the next and previous patch, the next and previous bank, and for the tuner.
+[This](http://youtu.be/Rjt3g90Kfm8) video demonstrates the standalone mode of the full version of the controller. The standalone controller behaves exactly like that.
 
 ***
 
