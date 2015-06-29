@@ -1,5 +1,15 @@
 This is for the full version. For the standalone version go [here](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version).
 
+# Contents
+[Overview](https://github.com/Craven112/ZoomControl/wiki/Full-Version#overview)
+[Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Full-Version#disclaimer)
+[Requirements](https://github.com/Craven112/ZoomControl/wiki/Full-Version#requirements)
+[Setting it all up](https://github.com/Craven112/ZoomControl/wiki/Full-Version#setting-it-all-up)
+[Arduino connections](https://github.com/Craven112/ZoomControl/wiki/Full-Version#arduino-connections)
+[Standalone mode](https://github.com/Craven112/ZoomControl/wiki/Full-Version#standalone-mode)
+[Failsafe](https://github.com/Craven112/ZoomControl/wiki/Full-Version#failsafe)
+[Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app)
+
 # Overview
 Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview.  
   
@@ -132,7 +142,7 @@ To go into the tuner:
 * Tip = Low
 * Ring = Low
 
-## Standalone mode
+# Standalone mode
 The full version has the option to use it as a standalone controller. To go into standalone mode you must power the controller down, and while holding the tuner button, power it back up. Keep holding the tuner button until the power led turns orange. Functions:
 * PatchA button: Previous patch
 * PatchB button: Next patch
@@ -141,10 +151,10 @@ The full version has the option to use it as a standalone controller. To go into
 * NextSong button: Not in use
 * Tuner button: Tuner/mute
 
-## Failsafe
+# Failsafe
 In case the bluetooth connection is lost, the controller has a failsafe function. The power led will turn red to indicate that the bluetooth connection is lost. The three patches will stay just like they were before the connection was lost. If either the previous or next song button is pressed the failsafe is activated. It will load three chosen patches into patch A, B and C. It is advised to use the three most important patches for this, the ones that are most essential to you. The failsafe patches can be set up in the Arduino code, under 'failsafeA', 'failsafeB', and 'failsafeC'. The default settings are patches A0, A1 and A2 respectively.
 
-## Using the Android app
+# Android app
 **Note: The app was made for a Samsung Galaxy Tab 2 10.1", it might not display properly on your device.**  
   
 **Note: Starting up the app for the first time might take some time, please be patient.**
