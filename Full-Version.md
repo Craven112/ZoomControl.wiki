@@ -91,7 +91,7 @@ If you don't need the tuner and expression simulation option, you can leave out 
 ***
 
 # Setting it all up
-1. Download the Arduino code and Android app [here](https://github.com/Craven112/ZoomControl/archive/master.zip).
+1. Download the Arduino code and Android app [here](https://github.com/Craven112/ZoomControl).
 2. Upload the Arduino code to the Arduino ([guide](https://www.arduino.cc/en/Main/Howto))
 3. Set the HC-05 baud rate to 115200 ([guide](http://www.instructables.com/id/AT-command-mode-of-HC-05-Bluetooth-module/?ALLSTEPS)) You can also change the name and password if you like.
 4. Connect everything to the Arduino
