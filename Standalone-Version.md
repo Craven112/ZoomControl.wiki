@@ -2,6 +2,15 @@ This is for the standalone version. For the full version go [here](https://githu
 
 ***
 
+# Contents
+[Overview](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#overview)
+[Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#diclaimer)
+[Requirements](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#requirements)
+[Setting it all up](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#setting-it-all-up)
+[Arduino connections](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version#arduino-connections)
+
+***
+
 # Overview
 The standalone version of the controller can be used to navigate through the patches of your Zoom. It has footswitches for the next and previous patch, the next and previous bank, and for the tuner.
 
@@ -68,6 +77,5 @@ The footcontroller can simulate a footswitch push through a mono 6.3mm cable.
 To go into the tuner:
 * Tip = Low
 * Ring = Low  
-
 
 
