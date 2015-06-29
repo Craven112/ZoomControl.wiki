@@ -29,6 +29,8 @@ In the bottom right corner there are three buttons. The 'tuner' button turns on 
 At the bottom center there is a slider. This is to set the volume of the currently selected patch. It is saved to a specific patch in a specific song. So you can set the volume for patch A0 differently for different songs, by changing the slider when those songs (and the patch) is selected.
 **This is currently not working!**
 
+Pressing the patch switches on the footcontroller changes the color of the buttons at the top right, indicating which patch is selected. When you press the tuner foorswitch the 'tuner' button will also turn red. Pressing the previous and next footswitches will select the next or previous song in the list. The patches and text follow.
+
 # Edit song screen
 ![](http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-30-00-12-18.png)
 In this screen you make all the edits to the different songs. By pressing it on the main screen you go into the edit screen of the song that was selected. 
