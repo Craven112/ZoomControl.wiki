@@ -13,7 +13,7 @@ The Android app can be used to control the full version of the controller. The i
 When you start the app you'll see the start screen with 3 buttons. Make sure bluetooth is on, and you've paired your Android device with the HC-05. You can then press the 'Connect to Bluetooth' button. You have to select the HC-05 from the list, and the text below the connect and disconnect buttons should change from orange to green. You can then press the 'next' button to go to the main screen.
 
 # Main screen
-http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-29-23-59-42_1.png
+![](http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-29-23-59-42_1.png)
 The main screen is where all the action happens. On the left you can find the list of songs. By pressing a song you select it, and the Zoom changes it's patch to Patch A as you've set it in the app. 
 
 On the top you can see the name of the selected song and it's index number (so a 1 means it's the first song in the list). 
@@ -30,7 +30,7 @@ At the bottom center there is a slider. This is to set the volume of the current
 **This is currently not working!**
 
 # Edit song screen
-http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-30-00-12-18.png
+![](http://img.photobucket.com/albums/v329/craven112/Screenshot_2015-06-30-00-12-18.png)
 In this screen you make all the edits to the different songs. By pressing it on the main screen you go into the edit screen of the song that was selected. 
 
 With the 'previous' and 'next' buttons at the top you can go to the previous and next song in the list.
