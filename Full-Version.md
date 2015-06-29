@@ -1,5 +1,5 @@
 This is for the full version. For the standalone version go [here](https://github.com/Craven112/ZoomControl/wiki/Standalone-Version).
-***
+***  
 # Contents
 [Overview](https://github.com/Craven112/ZoomControl/wiki/Full-Version#overview)  
 [Disclaimer](https://github.com/Craven112/ZoomControl/wiki/Full-Version#disclaimer)  
@@ -9,7 +9,7 @@ This is for the full version. For the standalone version go [here](https://githu
 [Standalone mode](https://github.com/Craven112/ZoomControl/wiki/Full-Version#standalone-mode)  
 [Failsafe](https://github.com/Craven112/ZoomControl/wiki/Full-Version#failsafe)  
 [Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app)  
-***
+***  
 # Overview
 Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview.  
   
@@ -89,7 +89,7 @@ If you don't need the tuner and expression simulation option, you can leave out 
 6. Install the Android app & run it
 7. Connect the Zoom to the USB host shield
 8. Done!
-***
+***  
 # Arduino connections
 Here's a schematic of the footcontroller:
 ![](http://img.photobucket.com/albums/v329/craven112/ZoomControl.jpg)
