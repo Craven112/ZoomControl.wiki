@@ -41,7 +41,7 @@ Lower right: Tuner button, goes to tuner. Settings button, goes to settings menu
   
 I made a pedalboard with 6 footswitches, from left to right: patchA, patchB, patchC, prev song, next song, and tuner. You don’t need the pedal board, since the Zoom can be fully controlled with the Android device, but for changing patches in the middle of the song it is much more convenient to use footswitches.  
   
-**Features**
+**Features**  
 * up to 100 songs, with 3 patches and a text box each
 * songs order can be changed
 * move/copy/insert functions
@@ -73,14 +73,14 @@ There are still some bugs that I need to work out, and some features to add, but
 # Requirements
 You can get away with only using the Android app, without any footswitches. But I don't recommend it. You could also choose to use less switches, for instance only 2 patch switches, or you could leave the prev/next song switches out. It's all up to you.  
   
-**Minimum requirements**
+**Minimum requirements**  
 * Zoom B3/G3
 * Arduino Uno
 * Arduino USB Host Shield
 * HC-05 Bluetooth Module
 * Resistors: 1x10k, 1x22k
 
-**Optional**
+**Optional**  
 * Momentary footswitches (6x)
 * LEDs (4x mono color, 1x duo color)
 * 6.3mm Stereo Jack
