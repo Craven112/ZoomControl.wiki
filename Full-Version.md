@@ -121,6 +121,12 @@ The HC-05 has 6 pins, of which 4 will be used. Note the voltage divider on the R
 * VCC = To VCC (5V)
 * EN = Not connected
 
+**Note: Always disconnect the HC-05 when you're uploading code to the Arduino**
+Since the HC-05 uses the same tx and rx pins as the usb connection on the Arduino, they will interfere. You could simply put a switch between vcc and the vcc pin on the HC-05, and disconnecting the power whenever you're uploading to the Arduino.
+
+**More info on the HC-05**
+The HC-05 has to be set up separately from the Arduino to set the BAUD rate, name and password. The BAUD rate has to be set to 115200, the name and password are up to you. Guide to setting up the HC-05 [here](http://www.instructables.com/id/AT-command-mode-of-HC-05-Bluetooth-module/?ALLSTEPS) and [here](http://www.techbitar.com/modify-the-hc-05-bluetooth-module-defaults-using-at-commands.html).
+
 **Note: Some pins might be labeled differently on your model**
 
 ### Control
