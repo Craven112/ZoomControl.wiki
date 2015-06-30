@@ -40,9 +40,14 @@ LEDs (2x)
 Enclosure
 Resistors: 2x220 ohm for every LED
 
+**Arduino libraries**  
+[USBH_MIDI](https://github.com/YuuichiAkagawa/USBH_MIDI)  
+[USB-Host_Shield_2.0](https://github.com/felis/USB_Host_Shield_2.0)
+
 ***
 
 # Setting it all up
+1. Download and install the [Arduino](https://www.arduino.cc/en/Main/Software) software and the required libraries ([here](https://github.com/YuuichiAkagawa/USBH_MIDI) and [here](https://github.com/felis/USB_Host_Shield_2.0)) ([guide to installing libraries](https://www.arduino.cc/en/guide/libraries))
 1. Download the Arduino code [here](https://github.com/Craven112/ZoomControl).
 2. Upload the Arduino code to the Arduino ([guide](https://www.arduino.cc/en/Main/Howto))
 4. Connect everything to the Arduino
