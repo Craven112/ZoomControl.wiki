@@ -11,6 +11,7 @@ This is for the full version. For the standalone version go [here](https://githu
 [Standalone mode](https://github.com/Craven112/ZoomControl/wiki/Full-Version#standalone-mode)  
 [Failsafe](https://github.com/Craven112/ZoomControl/wiki/Full-Version#failsafe)  
 [Android app](https://github.com/Craven112/ZoomControl/wiki/Full-Version#android-app) 
+[SysEx messages](https://github.com/Craven112/ZoomControl/wiki/Full-Version#sysex-messages)
  
 ***  
 
@@ -170,4 +171,30 @@ In case the bluetooth connection is lost, the controller has a failsafe function
   
 **Note: Starting up the app for the first time might take some time, please be patient.**
 
-This section will be added later
+Go [here](https://github.com/Craven112/ZoomControl/wiki/Android-app) for more info on the app.
+
+# SysEx messages
+**For future reference**
+These are the SysEx messages send between Edit&Share and the Zoom.
+
+Code format: {F0 [base] [code] F7}
+[Base] for B3: [52 00 4F]
+[Base] for G3x: [52 00 59]
+
+Every 500ms Edit&Share sends:
+[code] = [50]
+Followed by
+[code] = [16] if nothing happens
+[code] = [new setting] if something happens
+
+The Zoom sends back: [code] = [17 45 00 00 00 00]
+
+For effect on/off and knob changes Edit&Share sends:
+[code] = [31 (effect) (what) (value) 00]
+(effect) = 0,1,2 for effects 1, 2 and 3 respectively
+(what) = for on/off: 0. For knob 1, 2, 3: 2,3,4
+(value) = 0=off, 1=on, otherwise: value to change (knob position)
+
+Other settings:
+[code] = [31 03 (what) (value) 00 F7]
+(what) = 02 for patch level, 08 for tempo, 0A for balance
