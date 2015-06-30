@@ -21,6 +21,8 @@ At the center of it all is an Arduino with a USB host shield. The Zoom is connec
 
 The idea is that you make a list of songs. You can assign 3 different patches (patch A, B and C) to each song. The (optional) pedalboard consists of 6 switches. Three switches to choose between patches A, B and C, a switch to go to the next song, a switch to go to the previous song, and a switch to enter tuner mode.  
 You don’t need the pedal board, since the Zoom can be fully controlled with the Android device, but for changing patches in the middle of the song it is much more convenient to use footswitches.  
+
+Have a look at [this](https://github.com/Craven112/ZoomControl/wiki/Android-app) page to read more about what the app can do.
   
 **Features**  
 * up to 100 songs, with 3 patches and a text box each
