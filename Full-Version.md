@@ -191,22 +191,25 @@ The Zoom sends back: [code] = [17 45 00 00 00 00]
   
 Changes Edit&Share sends:  
 [code] = [31 A B C 00]  
-A:  00 = effect 1
-    01 = effect 2 
-    02 = effect 3 
-    03 = other settings (for Zoom B3)
-    06 = other settings (for Zoom G3x)  
-B:  00 = switch on/off
-    01 = change effect  
-    02 = knob 1  
-    03 = knob 2  
-    04 = knob 3   
-   if A = 'other settings':  
-    02 = patch level  
-    08 = tempo  
-    0A = balance  
-C:  00 = off
-    01 = on
-   otherwise:
-    C = value
+**A:**  
+* 00 = effect 1
+* 01 = effect 2 
+* 02 = effect 3 
+* 03 = other settings (for Zoom B3)
+* 06 = other settings (for Zoom G3x)  
+**B:**  
+* 00 = switch on/off
+* 01 = change effect  
+* 02 = knob 1  
+* 03 = knob 2  
+* 04 = knob 3   
+if A = 'other settings':  
+* 02 = patch level  
+* 08 = tempo  
+* 0A = balance  
+**C:**  
+* 00 = off
+* 01 = on
+otherwise:
+* C = value
  
