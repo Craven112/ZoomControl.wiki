@@ -15,11 +15,11 @@ This is for the full version. For the standalone version go [here](https://githu
 ***  
 
 # Overview
-Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview.  
+Watch [this](https://www.youtube.com/watch?v=CtFdKwCr1fM) video for an overview of the full setup.  
   
-At the center of it all is an Arduino with a USB host shield. The Zoom is connected to the USB host shield, and is sent program changes (A0-J9). Using a HC-05 bluetooth module the Arduino communicates with my Android tablet.  
- 
-The (optional) pedalboard consists of 6 switches. Three switches to choose between patches A, B and C, a switch to go to the next song, a switch to go to the previous song, and a switch to enter tuner mode.  
+At the center of it all is an Arduino with a USB host shield. The Zoom is connected to the USB host shield, and is sent program changes (A0-J9). Using a HC-05 bluetooth module the Arduino communicates with an Android device.  
+
+The idea is that you make a list of songs. You can assign 3 different patches (patch A, B and C) to each song. The (optional) pedalboard consists of 6 switches. Three switches to choose between patches A, B and C, a switch to go to the next song, a switch to go to the previous song, and a switch to enter tuner mode.  
 You don’t need the pedal board, since the Zoom can be fully controlled with the Android device, but for changing patches in the middle of the song it is much more convenient to use footswitches.  
   
 **Features**  
