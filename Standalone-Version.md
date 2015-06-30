@@ -26,22 +26,22 @@ The standalone version of the controller can be used to navigate through the pat
 If you don't need the tuner, you can leave out the tuner switch and the mono jack.
 
 **Minimum requirements**  
-Zoom B3/G3
-Arduino Uno
-Arduino USB Host Shield
-Momentary footswitches (4x)
-Resistors: 1x 10k for every switch
+* Zoom B3/G3
+* Arduino Uno
+* Arduino USB Host Shield
+* Momentary footswitches (4x)
+* Resistors: 1x 10k for every switch
 
 **Optional**  
-Momentary footswitches (1x)
-LEDs (2x)
-6.3mm Mono Jack
-Enclosure
-Resistors: 2x220 ohm for every LED
+* Momentary footswitches (1x)
+* LEDs (2x)
+* 6.3mm Mono Jack
+* Enclosure
+* Resistors: 2x220 ohm for every LED
 
 **Arduino libraries**  
-[USBH_MIDI](https://github.com/YuuichiAkagawa/USBH_MIDI)  
-[USB-Host_Shield_2.0](https://github.com/felis/USB_Host_Shield_2.0)
+* [USBH_MIDI](https://github.com/YuuichiAkagawa/USBH_MIDI)  
+* [USB-Host_Shield_2.0](https://github.com/felis/USB_Host_Shield_2.0)
 
 ***
 
