@@ -79,7 +79,7 @@ You can get away with only using the Android app, without any footswitches. But 
 # Setting it all up
 1. Download and install the [Arduino](https://www.arduino.cc/en/Main/Software) software and the required libraries ([here](https://github.com/YuuichiAkagawa/USBH_MIDI) and [here](https://github.com/felis/USB_Host_Shield_2.0)) ([guide to installing libraries](https://www.arduino.cc/en/guide/libraries))
 1. Download the Arduino code and Android app [here](https://github.com/Craven112/ZoomControl).
-2. Upload the Arduino code to the Arduino ([guide](https://www.arduino.cc/en/Main/Howto))
+2. Upload the Arduino code to the Arduino ([guide](https://www.arduino.cc/en/Main/Howto)) (**Always disconnect the HC-05 when you're uploading code**)
 3. Set the HC-05 baud rate to 115200 ([guide](http://www.instructables.com/id/AT-command-mode-of-HC-05-Bluetooth-module/?ALLSTEPS)) You can also change the name and password if you like.
 4. Connect everything to the Arduino
 5. Pair the HC-05 to your Android device (default password is probably 0000)
