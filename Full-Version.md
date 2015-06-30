@@ -87,6 +87,10 @@ You can get away with only using the Android app, without any footswitches. But 
 * Enclosure
 * Resistors: 1x220 ohm for every LED, 10k for every switch
 
+**Arduino libraries** 
+[USBH_MIDI](https://github.com/YuuichiAkagawa/USBH_MIDI)  
+[USB-Host_Shield_2.0](https://github.com/felis/USB_Host_Shield_2.0)
+
 ***
 
 # Setting it all up
