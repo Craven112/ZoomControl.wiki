@@ -25,15 +25,14 @@ The standalone version of the controller can be used to navigate through the pat
 # Requirements
 If you don't need the tuner, you can leave out the tuner switch and the mono jack.
 
-**Minimum requirements**
+**Minimum requirements**  
 Zoom B3/G3
 Arduino Uno
 Arduino USB Host Shield
 Momentary footswitches (4x)
 Resistors: 1x 10k for every switch
 
-**Optional**
-
+**Optional**  
 Momentary footswitches (1x)
 LEDs (2x)
 6.3mm Mono Jack
