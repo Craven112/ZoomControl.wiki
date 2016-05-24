@@ -213,7 +213,7 @@ if A = 'other settings':
 otherwise:
 * C = value
 
-This list is incomplete, so if you find anything please let me know at cdeenen[at]outlook.com and I'll update the list.
+This list is incomplete, so if you find anything please let me know at cdeenen@outlook.com and I'll update the list.
 
 I have not been able to successfully send SysEx messages from the controller. I tried simply sending the code and I tried including the 500ms repetition.
 After the initial sync I was able to send custom SysEx messages from my computer to change the settings on the Zoom as long as I didn't disconnect the Zoom. Sending SysEx messages without first starting up Edit&Share did not work.
