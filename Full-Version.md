@@ -131,7 +131,7 @@ The HC-05 has to be set up separately from the Arduino to set the BAUD rate, nam
 **Note: Some pins might be labeled differently on your model**
 
 ### Control
-**Note: Expression pedal function is currently not fully working!**  
+**Note: Expression pedal function has been successfully emulated using a digital potentiometer, a DAC might also work. This is not included in the code.**  
 The footcontroller can simulate both a footswitch and an expression pedal through a single stereo cable. 
 * Sleeve = Not connected (ground is already supplied through the USB cable)
 * Ring = Pin 9
@@ -181,13 +181,13 @@ Code structure: {F0 [base] [code] F7}
 [Base] for B3: [52 00 4F]  
 [Base] for G3x: [52 00 59]  
 
-Every 500ms Edit&Share sends:  
+At startup Edit&Share sends a lot of information to the Zoom and vice versa to sync the two. After that Edit&Share sends the following every 500ms (probably to check if both devices are still awake and connected):  
 [code] = [50]  
 Followed by  
 [code] = [16] if nothing happens  
 [code] = [new setting] if something happens  
   
-The Zoom sends back: [code] = [17 45 00 00 00 00]  
+The Zoom then responds with: [code] = [17 45 00 00 00 00]  
   
 Changes Edit&Share sends:  
 [code] = [31 A B C 00]  
@@ -212,4 +212,9 @@ if A = 'other settings':
 * 01 = on
 otherwise:
 * C = value
- 
+
+This list is incomplete, so if you find anything please let me know at cdeenen[at]outlook.com and I'll update the list.
+
+I have not been able to successfully send SysEx messages from the controller. I tried simply sending the code and I tried including the 500ms repetition.
+After the initial sync I was able to send custom SysEx messages from my computer to change the settings on the Zoom as long as I didn't disconnect the Zoom. Sending SysEx messages without first starting up Edit&Share did not work.
+Edit&Share probably sends some kind of message to let the Zoom know to listen for SysEx messages, but I have not worked this out.
